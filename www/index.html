@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Minik Oyun</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="spk" class="btn" aria-label="Tekrar dinle">🔊</button>
+<button id="home" class="btn hidden" aria-label="Ana menu">🏠</button>
+<button id="gear" class="btn" aria-label="Ebeveyn"><span id="fill"></span>⚙️</button>
+<div id="menu" class="screen"></div>
+<div id="game" class="screen hidden"><div id="dots"></div><div id="stage"></div></div>
+<div id="panel" class="hidden">
+  <div class="box">
+    <button class="btn big" id="mute">🔊</button>
+    <button class="btn big" id="quit">🚪</button>
+    <button class="btn big" id="close">↩️</button>
+  </div>
+</div>
+<div id="fx"></div>
+<script src="app.js"></script>
+</body>
+</html>
